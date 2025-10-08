@@ -1,0 +1,1 @@
+D:\Cmc\ thực\ tập\Giai\ đoạn\ 2\pipeline\target\debug\pipeline.exe: D:\Cmc\ thực\ tập\Giai\ đoạn\ 2\pipeline\src\build_name_pipe.rs D:\Cmc\ thực\ tập\Giai\ đoạn\ 2\pipeline\src\convert2utf16.rs D:\Cmc\ thực\ tập\Giai\ đoạn\ 2\pipeline\src\lib.rs D:\Cmc\ thực\ tập\Giai\ đoạn\ 2\pipeline\src\main.rs
